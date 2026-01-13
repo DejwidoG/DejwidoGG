@@ -1,2 +1,2 @@
 # DejwidoGG
-stronka
+index.html Znajduje sie w folderze "3"
